@@ -1,0 +1,2 @@
+rootProject.name = "DummyPhoto"
+include ':app'

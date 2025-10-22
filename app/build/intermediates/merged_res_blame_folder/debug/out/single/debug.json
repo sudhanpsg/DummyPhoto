@@ -1,0 +1,74 @@
+[
+    {
+        "merged": "/Users/sudhanpsg/.gradle/daemon/8.5/com.example.dummyphoto.app-merged_res-28:/drawable_photo1.xml.flat",
+        "source": "/Users/sudhanpsg/.gradle/daemon/8.5/com.example.dummyphoto.app-main-30:/drawable/photo1.xml"
+    },
+    {
+        "merged": "/Users/sudhanpsg/.gradle/daemon/8.5/com.example.dummyphoto.app-merged_res-28:/drawable_photo2.xml.flat",
+        "source": "/Users/sudhanpsg/.gradle/daemon/8.5/com.example.dummyphoto.app-main-30:/drawable/photo2.xml"
+    },
+    {
+        "merged": "/Users/sudhanpsg/.gradle/daemon/8.5/com.example.dummyphoto.app-merged_res-28:/xml_data_extraction_rules.xml.flat",
+        "source": "/Users/sudhanpsg/.gradle/daemon/8.5/com.example.dummyphoto.app-main-30:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.example.dummyphoto.app-merged_res-28:/mipmap-xxhdpi_ic_launcher_round.xml.flat",
+        "source": "com.example.dummyphoto.app-main-30:/mipmap-xxhdpi/ic_launcher_round.xml"
+    },
+    {
+        "merged": "/Users/sudhanpsg/.gradle/daemon/8.5/com.example.dummyphoto.app-merged_res-28:/mipmap-mdpi_ic_launcher.xml.flat",
+        "source": "/Users/sudhanpsg/.gradle/daemon/8.5/com.example.dummyphoto.app-main-30:/mipmap-mdpi/ic_launcher.xml"
+    },
+    {
+        "merged": "/Users/sudhanpsg/.gradle/daemon/8.5/com.example.dummyphoto.app-merged_res-28:/xml_backup_rules.xml.flat",
+        "source": "/Users/sudhanpsg/.gradle/daemon/8.5/com.example.dummyphoto.app-main-30:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.example.dummyphoto.app-merged_res-28:/mipmap-mdpi_ic_launcher_round.xml.flat",
+        "source": "com.example.dummyphoto.app-main-30:/mipmap-mdpi/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.example.dummyphoto.app-merged_res-28:/mipmap-xhdpi_ic_launcher.xml.flat",
+        "source": "com.example.dummyphoto.app-main-30:/mipmap-xhdpi/ic_launcher.xml"
+    },
+    {
+        "merged": "/Users/sudhanpsg/.gradle/daemon/8.5/com.example.dummyphoto.app-merged_res-28:/layout_activity_main.xml.flat",
+        "source": "/Users/sudhanpsg/.gradle/daemon/8.5/com.example.dummyphoto.app-main-30:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/Users/sudhanpsg/.gradle/daemon/8.5/com.example.dummyphoto.app-merged_res-28:/drawable_photo5.xml.flat",
+        "source": "/Users/sudhanpsg/.gradle/daemon/8.5/com.example.dummyphoto.app-main-30:/drawable/photo5.xml"
+    },
+    {
+        "merged": "com.example.dummyphoto.app-merged_res-28:/mipmap-xxxhdpi_ic_launcher_round.xml.flat",
+        "source": "com.example.dummyphoto.app-main-30:/mipmap-xxxhdpi/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.example.dummyphoto.app-merged_res-28:/mipmap-xxxhdpi_ic_launcher.xml.flat",
+        "source": "com.example.dummyphoto.app-main-30:/mipmap-xxxhdpi/ic_launcher.xml"
+    },
+    {
+        "merged": "/Users/sudhanpsg/.gradle/daemon/8.5/com.example.dummyphoto.app-merged_res-28:/drawable_photo4.xml.flat",
+        "source": "/Users/sudhanpsg/.gradle/daemon/8.5/com.example.dummyphoto.app-main-30:/drawable/photo4.xml"
+    },
+    {
+        "merged": "com.example.dummyphoto.app-merged_res-28:/mipmap-hdpi_ic_launcher.xml.flat",
+        "source": "com.example.dummyphoto.app-main-30:/mipmap-hdpi/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.dummyphoto.app-merged_res-28:/mipmap-xhdpi_ic_launcher_round.xml.flat",
+        "source": "com.example.dummyphoto.app-main-30:/mipmap-xhdpi/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.example.dummyphoto.app-merged_res-28:/mipmap-hdpi_ic_launcher_round.xml.flat",
+        "source": "com.example.dummyphoto.app-main-30:/mipmap-hdpi/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.example.dummyphoto.app-merged_res-28:/mipmap-xxhdpi_ic_launcher.xml.flat",
+        "source": "com.example.dummyphoto.app-main-30:/mipmap-xxhdpi/ic_launcher.xml"
+    },
+    {
+        "merged": "/Users/sudhanpsg/.gradle/daemon/8.5/com.example.dummyphoto.app-merged_res-28:/drawable_photo3.xml.flat",
+        "source": "/Users/sudhanpsg/.gradle/daemon/8.5/com.example.dummyphoto.app-main-30:/drawable/photo3.xml"
+    }
+]
