@@ -39,78 +39,77 @@
 26-->/Users/sudhanpsg/Documents/GitHub/DummyPhoto/app/src/main/AndroidManifest.xml:12:9-54
 27        android:supportsRtl="true"
 27-->/Users/sudhanpsg/Documents/GitHub/DummyPhoto/app/src/main/AndroidManifest.xml:13:9-35
-28        android:testOnly="true"
-29        android:theme="@style/Theme.DummyPhoto" >
-29-->/Users/sudhanpsg/Documents/GitHub/DummyPhoto/app/src/main/AndroidManifest.xml:14:9-48
-30        <activity
-30-->/Users/sudhanpsg/Documents/GitHub/DummyPhoto/app/src/main/AndroidManifest.xml:17:9-38:20
-31            android:name="com.example.dummyphoto.MainActivity"
-31-->/Users/sudhanpsg/Documents/GitHub/DummyPhoto/app/src/main/AndroidManifest.xml:18:13-41
-32            android:exported="true"
-32-->/Users/sudhanpsg/Documents/GitHub/DummyPhoto/app/src/main/AndroidManifest.xml:19:13-36
-33            android:theme="@style/Theme.DummyPhoto" >
-33-->/Users/sudhanpsg/Documents/GitHub/DummyPhoto/app/src/main/AndroidManifest.xml:20:13-52
-34            <intent-filter>
-34-->/Users/sudhanpsg/Documents/GitHub/DummyPhoto/app/src/main/AndroidManifest.xml:21:13-24:29
-35                <action android:name="android.intent.action.MAIN" />
-35-->/Users/sudhanpsg/Documents/GitHub/DummyPhoto/app/src/main/AndroidManifest.xml:22:17-69
-35-->/Users/sudhanpsg/Documents/GitHub/DummyPhoto/app/src/main/AndroidManifest.xml:22:25-66
-36
-37                <category android:name="android.intent.category.LAUNCHER" />
-37-->/Users/sudhanpsg/Documents/GitHub/DummyPhoto/app/src/main/AndroidManifest.xml:23:17-77
-37-->/Users/sudhanpsg/Documents/GitHub/DummyPhoto/app/src/main/AndroidManifest.xml:23:27-74
-38            </intent-filter>
-39
-40            <!-- Intent filter for external apps to open this app -->
-41            <intent-filter>
-41-->/Users/sudhanpsg/Documents/GitHub/DummyPhoto/app/src/main/AndroidManifest.xml:27:13-31:29
-42                <action android:name="android.intent.action.VIEW" />
-42-->/Users/sudhanpsg/Documents/GitHub/DummyPhoto/app/src/main/AndroidManifest.xml:28:17-69
-42-->/Users/sudhanpsg/Documents/GitHub/DummyPhoto/app/src/main/AndroidManifest.xml:28:25-66
-43
-44                <category android:name="android.intent.category.DEFAULT" />
-44-->/Users/sudhanpsg/Documents/GitHub/DummyPhoto/app/src/main/AndroidManifest.xml:29:17-76
-44-->/Users/sudhanpsg/Documents/GitHub/DummyPhoto/app/src/main/AndroidManifest.xml:29:27-73
-45
-46                <data android:mimeType="image/*" />
-46-->/Users/sudhanpsg/Documents/GitHub/DummyPhoto/app/src/main/AndroidManifest.xml:30:17-52
-46-->/Users/sudhanpsg/Documents/GitHub/DummyPhoto/app/src/main/AndroidManifest.xml:30:23-49
-47            </intent-filter>
-48
-49            <!-- Custom intent filter for specific action -->
-50            <intent-filter>
-50-->/Users/sudhanpsg/Documents/GitHub/DummyPhoto/app/src/main/AndroidManifest.xml:34:13-37:29
-51                <action android:name="com.example.dummyphoto.VIEW_PHOTOS" />
-51-->/Users/sudhanpsg/Documents/GitHub/DummyPhoto/app/src/main/AndroidManifest.xml:35:17-77
-51-->/Users/sudhanpsg/Documents/GitHub/DummyPhoto/app/src/main/AndroidManifest.xml:35:25-74
-52
-53                <category android:name="android.intent.category.DEFAULT" />
-53-->/Users/sudhanpsg/Documents/GitHub/DummyPhoto/app/src/main/AndroidManifest.xml:29:17-76
-53-->/Users/sudhanpsg/Documents/GitHub/DummyPhoto/app/src/main/AndroidManifest.xml:29:27-73
-54            </intent-filter>
-55        </activity>
-56
-57        <provider
-57-->[androidx.emoji2:emoji2:1.2.0] /Users/sudhanpsg/.gradle/caches/transforms-3/9e497d5e9f54b6e90ad951dbab4c9ece/transformed/emoji2-1.2.0/AndroidManifest.xml:24:9-32:20
-58            android:name="androidx.startup.InitializationProvider"
-58-->[androidx.emoji2:emoji2:1.2.0] /Users/sudhanpsg/.gradle/caches/transforms-3/9e497d5e9f54b6e90ad951dbab4c9ece/transformed/emoji2-1.2.0/AndroidManifest.xml:25:13-67
-59            android:authorities="com.example.dummyphoto.androidx-startup"
-59-->[androidx.emoji2:emoji2:1.2.0] /Users/sudhanpsg/.gradle/caches/transforms-3/9e497d5e9f54b6e90ad951dbab4c9ece/transformed/emoji2-1.2.0/AndroidManifest.xml:26:13-68
-60            android:exported="false" >
-60-->[androidx.emoji2:emoji2:1.2.0] /Users/sudhanpsg/.gradle/caches/transforms-3/9e497d5e9f54b6e90ad951dbab4c9ece/transformed/emoji2-1.2.0/AndroidManifest.xml:27:13-37
-61            <meta-data
-61-->[androidx.emoji2:emoji2:1.2.0] /Users/sudhanpsg/.gradle/caches/transforms-3/9e497d5e9f54b6e90ad951dbab4c9ece/transformed/emoji2-1.2.0/AndroidManifest.xml:29:13-31:52
-62                android:name="androidx.emoji2.text.EmojiCompatInitializer"
-62-->[androidx.emoji2:emoji2:1.2.0] /Users/sudhanpsg/.gradle/caches/transforms-3/9e497d5e9f54b6e90ad951dbab4c9ece/transformed/emoji2-1.2.0/AndroidManifest.xml:30:17-75
-63                android:value="androidx.startup" />
-63-->[androidx.emoji2:emoji2:1.2.0] /Users/sudhanpsg/.gradle/caches/transforms-3/9e497d5e9f54b6e90ad951dbab4c9ece/transformed/emoji2-1.2.0/AndroidManifest.xml:31:17-49
-64            <meta-data
-64-->[androidx.lifecycle:lifecycle-process:2.4.1] /Users/sudhanpsg/.gradle/caches/transforms-3/e06aa37db755f95a071deab60dc4e10c/transformed/lifecycle-process-2.4.1/AndroidManifest.xml:31:13-33:52
-65                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
-65-->[androidx.lifecycle:lifecycle-process:2.4.1] /Users/sudhanpsg/.gradle/caches/transforms-3/e06aa37db755f95a071deab60dc4e10c/transformed/lifecycle-process-2.4.1/AndroidManifest.xml:32:17-78
-66                android:value="androidx.startup" />
-66-->[androidx.lifecycle:lifecycle-process:2.4.1] /Users/sudhanpsg/.gradle/caches/transforms-3/e06aa37db755f95a071deab60dc4e10c/transformed/lifecycle-process-2.4.1/AndroidManifest.xml:33:17-49
-67        </provider>
-68    </application>
-69
-70</manifest>
+28        android:theme="@style/Theme.DummyPhoto" >
+28-->/Users/sudhanpsg/Documents/GitHub/DummyPhoto/app/src/main/AndroidManifest.xml:14:9-48
+29        <activity
+29-->/Users/sudhanpsg/Documents/GitHub/DummyPhoto/app/src/main/AndroidManifest.xml:17:9-38:20
+30            android:name="com.example.dummyphoto.MainActivity"
+30-->/Users/sudhanpsg/Documents/GitHub/DummyPhoto/app/src/main/AndroidManifest.xml:18:13-41
+31            android:exported="true"
+31-->/Users/sudhanpsg/Documents/GitHub/DummyPhoto/app/src/main/AndroidManifest.xml:19:13-36
+32            android:theme="@style/Theme.DummyPhoto" >
+32-->/Users/sudhanpsg/Documents/GitHub/DummyPhoto/app/src/main/AndroidManifest.xml:20:13-52
+33            <intent-filter>
+33-->/Users/sudhanpsg/Documents/GitHub/DummyPhoto/app/src/main/AndroidManifest.xml:21:13-24:29
+34                <action android:name="android.intent.action.MAIN" />
+34-->/Users/sudhanpsg/Documents/GitHub/DummyPhoto/app/src/main/AndroidManifest.xml:22:17-69
+34-->/Users/sudhanpsg/Documents/GitHub/DummyPhoto/app/src/main/AndroidManifest.xml:22:25-66
+35
+36                <category android:name="android.intent.category.LAUNCHER" />
+36-->/Users/sudhanpsg/Documents/GitHub/DummyPhoto/app/src/main/AndroidManifest.xml:23:17-77
+36-->/Users/sudhanpsg/Documents/GitHub/DummyPhoto/app/src/main/AndroidManifest.xml:23:27-74
+37            </intent-filter>
+38
+39            <!-- Intent filter for external apps to open this app -->
+40            <intent-filter>
+40-->/Users/sudhanpsg/Documents/GitHub/DummyPhoto/app/src/main/AndroidManifest.xml:27:13-31:29
+41                <action android:name="android.intent.action.VIEW" />
+41-->/Users/sudhanpsg/Documents/GitHub/DummyPhoto/app/src/main/AndroidManifest.xml:28:17-69
+41-->/Users/sudhanpsg/Documents/GitHub/DummyPhoto/app/src/main/AndroidManifest.xml:28:25-66
+42
+43                <category android:name="android.intent.category.DEFAULT" />
+43-->/Users/sudhanpsg/Documents/GitHub/DummyPhoto/app/src/main/AndroidManifest.xml:29:17-76
+43-->/Users/sudhanpsg/Documents/GitHub/DummyPhoto/app/src/main/AndroidManifest.xml:29:27-73
+44
+45                <data android:mimeType="image/*" />
+45-->/Users/sudhanpsg/Documents/GitHub/DummyPhoto/app/src/main/AndroidManifest.xml:30:17-52
+45-->/Users/sudhanpsg/Documents/GitHub/DummyPhoto/app/src/main/AndroidManifest.xml:30:23-49
+46            </intent-filter>
+47
+48            <!-- Custom intent filter for specific action -->
+49            <intent-filter>
+49-->/Users/sudhanpsg/Documents/GitHub/DummyPhoto/app/src/main/AndroidManifest.xml:34:13-37:29
+50                <action android:name="com.example.dummyphoto.VIEW_PHOTOS" />
+50-->/Users/sudhanpsg/Documents/GitHub/DummyPhoto/app/src/main/AndroidManifest.xml:35:17-77
+50-->/Users/sudhanpsg/Documents/GitHub/DummyPhoto/app/src/main/AndroidManifest.xml:35:25-74
+51
+52                <category android:name="android.intent.category.DEFAULT" />
+52-->/Users/sudhanpsg/Documents/GitHub/DummyPhoto/app/src/main/AndroidManifest.xml:29:17-76
+52-->/Users/sudhanpsg/Documents/GitHub/DummyPhoto/app/src/main/AndroidManifest.xml:29:27-73
+53            </intent-filter>
+54        </activity>
+55
+56        <provider
+56-->[androidx.emoji2:emoji2:1.2.0] /Users/sudhanpsg/.gradle/caches/transforms-3/9e497d5e9f54b6e90ad951dbab4c9ece/transformed/emoji2-1.2.0/AndroidManifest.xml:24:9-32:20
+57            android:name="androidx.startup.InitializationProvider"
+57-->[androidx.emoji2:emoji2:1.2.0] /Users/sudhanpsg/.gradle/caches/transforms-3/9e497d5e9f54b6e90ad951dbab4c9ece/transformed/emoji2-1.2.0/AndroidManifest.xml:25:13-67
+58            android:authorities="com.example.dummyphoto.androidx-startup"
+58-->[androidx.emoji2:emoji2:1.2.0] /Users/sudhanpsg/.gradle/caches/transforms-3/9e497d5e9f54b6e90ad951dbab4c9ece/transformed/emoji2-1.2.0/AndroidManifest.xml:26:13-68
+59            android:exported="false" >
+59-->[androidx.emoji2:emoji2:1.2.0] /Users/sudhanpsg/.gradle/caches/transforms-3/9e497d5e9f54b6e90ad951dbab4c9ece/transformed/emoji2-1.2.0/AndroidManifest.xml:27:13-37
+60            <meta-data
+60-->[androidx.emoji2:emoji2:1.2.0] /Users/sudhanpsg/.gradle/caches/transforms-3/9e497d5e9f54b6e90ad951dbab4c9ece/transformed/emoji2-1.2.0/AndroidManifest.xml:29:13-31:52
+61                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+61-->[androidx.emoji2:emoji2:1.2.0] /Users/sudhanpsg/.gradle/caches/transforms-3/9e497d5e9f54b6e90ad951dbab4c9ece/transformed/emoji2-1.2.0/AndroidManifest.xml:30:17-75
+62                android:value="androidx.startup" />
+62-->[androidx.emoji2:emoji2:1.2.0] /Users/sudhanpsg/.gradle/caches/transforms-3/9e497d5e9f54b6e90ad951dbab4c9ece/transformed/emoji2-1.2.0/AndroidManifest.xml:31:17-49
+63            <meta-data
+63-->[androidx.lifecycle:lifecycle-process:2.4.1] /Users/sudhanpsg/.gradle/caches/transforms-3/e06aa37db755f95a071deab60dc4e10c/transformed/lifecycle-process-2.4.1/AndroidManifest.xml:31:13-33:52
+64                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+64-->[androidx.lifecycle:lifecycle-process:2.4.1] /Users/sudhanpsg/.gradle/caches/transforms-3/e06aa37db755f95a071deab60dc4e10c/transformed/lifecycle-process-2.4.1/AndroidManifest.xml:32:17-78
+65                android:value="androidx.startup" />
+65-->[androidx.lifecycle:lifecycle-process:2.4.1] /Users/sudhanpsg/.gradle/caches/transforms-3/e06aa37db755f95a071deab60dc4e10c/transformed/lifecycle-process-2.4.1/AndroidManifest.xml:33:17-49
+66        </provider>
+67    </application>
+68
+69</manifest>

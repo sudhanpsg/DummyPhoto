@@ -1,0 +1,3 @@
+com.example.dummyphoto.test
+style WhiteBackgroundDialogTheme
+style WhiteBackgroundTheme
